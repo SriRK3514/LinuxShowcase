@@ -8,17 +8,28 @@ The greatest and the most native About My PC app for Linux.
 > Will change depending on your PC/Laptop. My specs are not your specs, and my PC running this flawlessly doesn't mean yours will. You get the point.
 ## Features
 ### Detects:
-PC/Laptop Name
+**PC/Laptop Name**: Pulls the PC's Name. (May be inaccurate)
 <br>
-CPU
+**Processor**: Shows the exact CPU name.
 <br>
-Memory
+**Memory**: Shows the amount of Memory on your Laptop/PC. (Will sometimes show lower than the full amount)
 <br>
-GPU
+**Graphics**: Shows the GPU that is in your Laptop/PC. (There is heavy name editing so that the GPU name doesn't take up huge space, which also sometimes causes broken naming. So, expect broken names.)
 <br>
-Linux Distro (*Python version only*)
+**Linux Distro**: Finds & States your Linux distro. (*Python version only*)
 <br>
-Linux Kernel
+**Linux Kernel**: Finds & states your kernel version.
 <br>
 <br>
 *And that's pretty much it...*
+## How to install
+### Python Zip
+#### Step 1:
+
+Download & Extract the Zip file from releases.
+#### Step 2:
+
+Go to your terminal, type this, and drag ```LinuxShowcase.py``` onto the terminal screen:
+````
+python3 <LinuxShowcase.py's path after dragging it in>
+````
