@@ -33,3 +33,6 @@ Go to your terminal, type this, and drag ```LinuxShowcase.py``` onto the termina
 ````
 python3 <LinuxShowcase.py's path after dragging it in>
 ````
+And then press ```enter```.
+<br>
+After that, it should open up and you should be able to use it normally.
